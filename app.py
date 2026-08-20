@@ -60,7 +60,7 @@ class StudentData(BaseModel):
 
     avg_daily_usage_hours: float = Field(
         ...,
-        ge=6,
+        ge=0,
         le=24
     )
 
