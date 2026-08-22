@@ -99,10 +99,12 @@ class StudentData(BaseModel):
 class PredictionResponse(BaseModel):
     predicted_mental_health_score : float
 
-# @app.get('/')
-# def greet():
-#     return {"This Project is Created by Nitin Pathak"}
 
+@app.get("/")
+def greet():
+    return {
+        "message": "Student Mental Health Score Predictor API is running"
+    }
 
 top_countries = ['Other','India','USA','Canada','Australia','UK','Germany','Turkey','Mexico','France']
 
